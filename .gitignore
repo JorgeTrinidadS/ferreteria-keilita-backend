@@ -1,0 +1,24 @@
+# Base de datos
+*.db
+*.db-shm
+*.db-wal
+
+# Entorno virtual
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.swp
